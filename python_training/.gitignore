@@ -1,0 +1,78 @@
+# ─────────────────────────────────────────────
+# Datasets  (large / raw data — never commit)
+# ─────────────────────────────────────────────
+datasets/
+
+# ─────────────────────────────────────────────
+# Extracted frames & landmarks  (generated)
+# ─────────────────────────────────────────────
+_frames/
+_landmarks/
+
+# ─────────────────────────────────────────────
+# Trained model weights  (binary, large)
+# ─────────────────────────────────────────────
+models/*.h5
+models/*.weights.h5
+
+# Exported ONNX models — tracked so users can run live_test.py without retraining
+# models/*.onnx
+
+# Keep generated evaluation plots
+# models/*.png  ← uncomment to also ignore plots
+
+# ─────────────────────────────────────────────
+# MediaPipe task file  (~7 MB — tracked so live_test.py works out of the box)
+# ─────────────────────────────────────────────
+# *.task
+
+# ─────────────────────────────────────────────
+# Logs
+# ─────────────────────────────────────────────
+logs/
+
+# ─────────────────────────────────────────────
+# Python cache & build artifacts
+# ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ─────────────────────────────────────────────
+# Virtual environments
+# ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─────────────────────────────────────────────
+# Jupyter / IPython
+# ─────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─────────────────────────────────────────────
+# IDE / OS clutter
+# ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─────────────────────────────────────────────
+# Secrets / environment files
+# ─────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
